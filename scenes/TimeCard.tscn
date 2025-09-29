@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://ekuucjse6w0q"]
+
+[ext_resource type="Script" uid="uid://dopkdsjr05g0c" path="res://Scripts/player/time_card.gd" id="1_cf48e"]
+[ext_resource type="PackedScene" uid="uid://cihksvp8h7mai" path="res://scenes/Card.tscn" id="2_8uis7"]
+[ext_resource type="Script" uid="uid://dcrjowrt0gqof" path="res://scripts/ui/backdrop.gd" id="3_0qpur"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_8uis7"]
+
+[node name="TimeCard" type="Node2D" node_paths=PackedStringArray("card_container")]
+script = ExtResource("1_cf48e")
+card_scene = ExtResource("2_8uis7")
+card_container = NodePath("CardContainer")
+
+[node name="Backdrop" type="Sprite2D" parent="."]
+position = Vector2(175.74997, 308.25)
+scale = Vector2(348.5, 617.5)
+texture = SubResource("CanvasTexture_8uis7")
+script = ExtResource("3_0qpur")
+
+[node name="CardContainer" type="Node2D" parent="."]

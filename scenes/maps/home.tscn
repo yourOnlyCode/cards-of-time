@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://che4bl6so63l4"]
+
+[ext_resource type="PackedScene" uid="uid://btcw282nukcvb" path="res://scenes/player.tscn" id="1_lpcta"]
+[ext_resource type="PackedScene" uid="uid://cgf7pq46h1663" path="res://scenes/environment/Environment.tscn" id="3_uu82w"]
+[ext_resource type="PackedScene" uid="uid://cifbs5wxt3q8n" path="res://scenes/environment/Tree.tscn" id="4_vutao"]
+
+[node name="Home" type="Node2D"]
+
+[node name="Environment" parent="." instance=ExtResource("3_uu82w")]
+
+[node name="Tree" parent="Environment" instance=ExtResource("4_vutao")]
+position = Vector2(429, 316)
+
+[node name="Tree2" parent="Environment" instance=ExtResource("4_vutao")]
+position = Vector2(370, 222)
+
+[node name="Tree3" parent="Environment" instance=ExtResource("4_vutao")]
+position = Vector2(595, 222)
+
+[node name="Tree4" parent="Environment" instance=ExtResource("4_vutao")]
+position = Vector2(558, 352)
+
+[node name="Tree5" parent="Environment" instance=ExtResource("4_vutao")]
+position = Vector2(461, 171)
+
+[node name="Player" parent="." instance=ExtResource("1_lpcta")]
+position = Vector2(483, 265)

@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://cifbs5wxt3q8n"]
+
+[ext_resource type="Script" uid="uid://bxm3nhcxn2vj8" path="res://Scripts/environment/tree.gd" id="1_ngr2k"]
+[ext_resource type="Script" uid="uid://f65s516s6gf0" path="res://scripts/age_component.gd" id="2_l5kjl"]
+[ext_resource type="Texture2D" uid="uid://c8ygev2a1fx7f" path="res://assets/Woods/sprites/objects/objects.png" id="3_ngr2k"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ngr2k"]
+radius = 9.0
+height = 20.0
+
+[node name="Tree" type="Node2D"]
+script = ExtResource("1_ngr2k")
+
+[node name="AgeComponent" type="Node2D" parent="." node_paths=PackedStringArray("owner_node")]
+script = ExtResource("2_l5kjl")
+owner_node = NodePath("..")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(-24, -31)
+texture = ExtResource("3_ngr2k")
+centered = false
+region_enabled = true
+region_rect = Rect2(-0.13542938, 80.20556, 47.284866, 63.31028)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, 16)
+shape = SubResource("CapsuleShape2D_ngr2k")

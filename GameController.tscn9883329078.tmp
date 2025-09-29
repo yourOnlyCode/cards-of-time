@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://duln7ysgnromk"]
+
+[ext_resource type="Script" uid="uid://dd2jeex3bp4wk" path="res://scripts/game_controller.gd" id="1_pqta4"]
+[ext_resource type="PackedScene" uid="uid://ekuucjse6w0q" path="res://scenes/TimeCard.tscn" id="3_5w14q"]
+
+[node name="GameController" type="Node"]
+script = ExtResource("1_pqta4")
+
+[node name="World2D" type="Node2D" parent="."]
+
+[node name="GUI" type="Node2D" parent="."]
+
+[node name="TimeCard" parent="GUI" instance=ExtResource("3_5w14q")]
